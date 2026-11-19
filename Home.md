@@ -1,0 +1,1 @@
+I hate Github wikis but this is probably the easiest way to document anything.
